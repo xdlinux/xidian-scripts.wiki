@@ -256,7 +256,7 @@ builder选项的值如下：
 
 注2：使用截图
 
-C:\Documents and Settings\Administrator\Application Data\Tencent\Users\419583183\QQ\WinTemp\RichOle\IT0(%KJV~GS2}RS@16L31EB.png
+![image](https://github.com/xdlinux/xidian-scripts/assets/20221896/86450c51-2813-499e-9808-5893c96622e3)
 
 ## 字典的查询
 
