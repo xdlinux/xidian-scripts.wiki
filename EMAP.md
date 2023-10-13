@@ -278,7 +278,7 @@ C:\Documents and Settings\Administrator\Application Data\Tencent\Users\419583183
 
 > 注：
 > 字典默认是需要登录访问的，如果想不登录访问，需要把字典的地址配置到无需权限的页面定义中，在这个页面前台就可以不登录访问。
-> `C:\Documents and Settings\Administrator\Application Data\Tencent\Users\419583183\QQ\WinTemp\RichOle\KTPMPX_L6W}I5W$136~U9AD.png`
+> ![image](https://github.com/xdlinux/xidian-scripts/assets/20221896/9036684c-691b-48ab-b056-7147de84c645)
 
 ## 其他说明
 
